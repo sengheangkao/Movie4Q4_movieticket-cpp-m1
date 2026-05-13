@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/main.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/main.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/main.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/User.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/User.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/User.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/User.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/Movie.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/Movie.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/Movie.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/Movie.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/Ticket.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/Ticket.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/Ticket.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/Ticket.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/DataManager.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/DataManager.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/DataManager.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/DataManager.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/AuthManager.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/AuthManager.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/AuthManager.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/AuthManager.cpp.o"
+},
+{
+  "directory": "/Users/serey168/Desktop/MovieTicket/build",
+  "command": "/usr/bin/c++  -I/Users/serey168/Desktop/MovieTicket/include -O3 -DNDEBUG -std=gnu++17 -arch arm64 -o CMakeFiles/MovieTicket.dir/src/MenuManager.cpp.o -c /Users/serey168/Desktop/MovieTicket/src/MenuManager.cpp",
+  "file": "/Users/serey168/Desktop/MovieTicket/src/MenuManager.cpp",
+  "output": "CMakeFiles/MovieTicket.dir/src/MenuManager.cpp.o"
+}
+]

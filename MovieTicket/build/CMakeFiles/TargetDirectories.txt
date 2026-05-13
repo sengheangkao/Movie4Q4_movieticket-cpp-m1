@@ -1,0 +1,3 @@
+/Users/serey168/Desktop/MovieTicket/build/CMakeFiles/MovieTicket.dir
+/Users/serey168/Desktop/MovieTicket/build/CMakeFiles/edit_cache.dir
+/Users/serey168/Desktop/MovieTicket/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,16 @@
+╔════════════════════════════════════════╗
+║          MOVIE4Q4 DIGITAL TICKET       ║
+╠════════════════════════════════════════╣
+║ Ticket ID : TKT0004
+║ User      : neang
+║ Movie     : Anaconda
+║ Hall      : Hall A
+║ Seat      : A8
+║ Date      : 2026-05-07
+║ Time      : 20:00
+║ Price     : $4.50
+║ Status    : Confirmed
+║ Generated : 2026-05-08 09:04:34
+╠════════════════════════════════════════╣
+║        Enjoy Your Movie Time           ║
+╚════════════════════════════════════════╝

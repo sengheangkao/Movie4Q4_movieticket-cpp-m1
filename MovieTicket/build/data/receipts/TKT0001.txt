@@ -1,0 +1,16 @@
+Movie4Q4 Ticket Receipt
+========================
+Ticket ID:    TKT0001
+Customer:     neang
+Movie:        FrozenII
+Movie ID:     MOV0008
+Hall:         Hall A
+Seat(s):      A2
+Seat Price:   $5.00
+Total:        $5.00
+Showtime:     2026-05-07 20:00
+Booking Date: 2026-05-08
+Status:       Confirmed
+Generated:    2026-05-08 08:26:47
+
+Thank you for booking with Movie4Q4.
